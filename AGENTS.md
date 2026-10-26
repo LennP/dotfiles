@@ -6,6 +6,7 @@
 - Reuse existing code, utilities, abstractions, and dependencies before introducing new ones.
 - Avoid unnecessary refactoring, abstractions, dependencies, and unrelated changes.
 - Prefer simple, readable, maintainable solutions over clever or over-engineered ones.
+- Prioritize a correct, working solution. Once it works, improve clarity and maintainability without adding unnecessary complexity.
 - Follow repository-specific instructions and configuration when they differ from these defaults.
 
 # Workflow & Autonomy
@@ -20,9 +21,9 @@
 
 # Code Style
 
-- Write concise, self-explanatory code with descriptive names.
+- Write concise code with descriptive function and variable names such that code explains itself.
+- Add comments only to explain decisions that aren’t obvious from the surrounding code, such as configuration choices.
 - Follow existing formatting, naming, import ordering, and linting conventions.
-- Avoid unnecessary comments; preserve existing comment conventions.
 - Prefer early returns and guard clauses over excessive nesting.
 - Avoid redundant variables, conditionals, and indirection.
 - Keep functions and components focused; extract logic only when it improves clarity or reuse.
