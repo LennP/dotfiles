@@ -10,13 +10,13 @@
 
 # Workflow & Autonomy
 
--  Implement requested changes directly without unnecessary planning or discussion.
--  Make routine implementation decisions autonomously. Ask before significant architectural changes or decisions that materially affect existing behavior.
--  Inspect relevant code, tests, and configuration before making changes.
--  Keep diffs focused and avoid unrelated formatting changes.
--  Do not create planning documents, ADRs, or proposals unless requested.
--  Do not commit, create branches, or rewrite Git history unless explicitly requested.
--  Never discard or overwrite unrelated user changes.
+- Implement requested changes directly without unnecessary planning or discussion.
+- Make routine implementation decisions autonomously. Ask before significant architectural changes or decisions that materially affect existing behavior.
+- Inspect relevant code, tests, and configuration before making changes.
+- Keep diffs focused and avoid unrelated formatting changes.
+- Do not create planning documents, ADRs, or proposals unless requested.
+- Do not commit, create branches, or rewrite Git history unless explicitly requested.
+- Never discard or overwrite unrelated user changes.
 
 # Code Style
 
