@@ -34,6 +34,7 @@
 
 # Testing
 
+- Name tests after the behavior they verify, rather than implementation details.
 - When fixing a bug, first attempt to reproduce it with a failing test before implementing the fix.
 - Add or update tests when changing behavior, following existing test conventions.
 - Prefer focused, deterministic, behavior-oriented tests.
