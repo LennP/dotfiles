@@ -29,21 +29,8 @@
 # TypeScript & JavaScript
 
 - Prefer strong typing without introducing unnecessary type complexity.
-- Avoid unnecessary type assertions, generics, and type abstractions.
 - Allow any when it meaningfully simplifies code, particularly in tests and mocks.
 - Reuse existing types and rely on type inference where practical.
-
-# React
-
-- Avoid unnecessary state, effects, and memoization.
-- Prefer derived values over duplicated state.
-- Keep reducers pure and state updates predictable.
-
-# C# / .NET
-
-- Preserve existing dependency injection and service abstractions.
-- Avoid unnecessary interfaces, wrappers, and architectural layers.
-- Propagate exceptions and cancellation appropriately.
 
 # Testing
 
@@ -63,7 +50,7 @@
 
 - Run relevant tests, linting, and type checks after making changes.
 - Expand verification when changes could affect multiple parts of the application.
-- Investigate failures before attributing them to existing issues.
+- Investigate test failures before assuming they are unrelated to the changes.
 - Report verification results accurately, including failures and checks that could not be performed.
 
 # Communication
