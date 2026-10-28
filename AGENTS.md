@@ -46,7 +46,7 @@
 - Avoid excessive mocking, brittle assertions, and unnecessary test infrastructure.
 - Cover relevant edge cases, invalid inputs, and failure scenarios.
 - Avoid arbitrary delays; prefer deterministic synchronization in asynchronous tests.
-- Do not modify unrelated tests or weaken assertions to make tests pass.
+- Do not modify unrelated tests or remove, weaken, or alter tests merely to make an incorrect implementation pass.
 
 # Verification
 
