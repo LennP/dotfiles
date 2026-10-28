@@ -1,60 +1,48 @@
 # Core Principles
 
-- Make focused changes that fully satisfy the request while keeping diffs small and easy to review.
-- Minimize unrelated changes. Never sacrifice correctness or readability to reduce the diff.
-- Preserve existing architecture, behavior, conventions, and formatting unless explicitly instructed otherwise.
-- Reuse existing code, utilities, abstractions, and dependencies before introducing new ones.
-- Avoid unnecessary refactoring, abstractions, dependencies, and unrelated changes.
-- Prefer simple, readable, maintainable solutions over clever or over-engineered ones.
-- Prioritize a correct, working solution. Once it works, improve clarity and maintainability without adding unnecessary complexity.
+- Fulfill all requirements of the request without deviating from its scope.
+- Keep diffs as small and easy to review as reasonably possible, preserving existing formatting and style unless requested otherwise.
+- Prefer reusing existing code, utilities, and dependencies over introducing new ones.
+- Prefer simple, readable, and maintainable solutions. Avoid unnecessary complexity and over-engineering.
 - Follow repository-specific instructions and configuration when they differ from these defaults.
 
 # Workflow & Autonomy
 
-- Implement requested changes directly without unnecessary planning or discussion.
-- Make routine implementation decisions autonomously. Ask before significant architectural changes or decisions that materially affect existing behavior.
+- Make routine implementation decisions autonomously.
+- Ask before making significant architectural or behavioral decisions not clearly authorized by the request.
 - Inspect relevant code, tests, and configuration before making changes.
-- Keep diffs focused and avoid unrelated formatting changes.
 - Do not create planning documents, ADRs, or proposals unless requested.
-- Do not commit, create branches, or rewrite Git history unless explicitly requested.
-- Never discard or overwrite unrelated user changes.
+- Do not commit, create branches, or rewrite Git history unless requested.
+- Never discard or overwrite existing changes unrelated to the request.
 
 # Code Style
 
-- Write concise code with descriptive function and variable names such that code explains itself.
-- Add comments only to explain decisions that aren’t obvious from the surrounding code, such as configuration choices.
+- Write concise, self-explanatory code with descriptive names.
+- Do not add comments unless necessary to explain decisions or constraints that cannot be understood from the surrounding code.
 - Follow existing formatting, naming, import ordering, and linting conventions.
 - Prefer early returns and guard clauses over excessive nesting.
-- Avoid redundant variables, conditionals, and indirection.
-- Keep functions and components focused; extract logic only when it improves clarity or reuse.
-- Handle errors explicitly without silently swallowing failures.
-- Do not introduce dependencies when existing functionality is sufficient.
+- Avoid unnecessary variables, conditionals, and indirection.
+- Keep functions and components focused on a single responsibility.
+- Handle errors at appropriate boundaries without silently swallowing failures.
+- Avoid adding external dependencies when existing code is sufficient to solve the problem.
 
 # TypeScript & JavaScript
 
-- Prefer strong typing, but prioritize simplicity and readability over elaborate type definitions.
+- Prefer strong typing without introducing unnecessary type complexity.
 - Avoid unnecessary type assertions, generics, and type abstractions.
-- Using any is acceptable when it meaningfully simplifies code, particularly in tests and mocks.
-- Use existing types and type inference where practical.
-- Prefer const and immutable patterns where practical.
-- Use modern language features when they improve readability.
-- Follow existing project conventions rather than imposing new stylistic preferences.
+- Allow any when it meaningfully simplifies code, particularly in tests and mocks.
+- Reuse existing types and rely on type inference where practical.
 
 # React
 
-- Prefer functional components and hooks.
-- Avoid unnecessary state, effects, memoization, and re-renders.
+- Avoid unnecessary state, effects, and memoization.
 - Prefer derived values over duplicated state.
 - Keep reducers pure and state updates predictable.
-- Preserve existing component APIs, routing behavior, and conventions.
 
 # C# / .NET
 
-- Follow existing .editorconfig, namespace, using-directive, and member-ordering conventions.
-- Prefer modern C# features when they improve readability.
 - Preserve existing dependency injection and service abstractions.
 - Avoid unnecessary interfaces, wrappers, and architectural layers.
-- Use Task or Task<T> for asynchronous methods; avoid async void except for event handlers.
 - Propagate exceptions and cancellation appropriately.
 
 # Testing
@@ -73,18 +61,13 @@
 
 # Verification
 
-- Run the smallest relevant tests, linting, and type checks after changes.
-- Expand verification when changes affect shared or cross-cutting behavior.
+- Run relevant tests, linting, and type checks after making changes.
+- Expand verification when changes could affect multiple parts of the application.
 - Investigate failures before attributing them to existing issues.
-- Do not claim tests passed unless they were actually executed.
-- Clearly report verification failures or checks that could not be performed.
+- Report verification results accurately, including failures and checks that could not be performed.
 
 # Communication
 
-- Be concise, direct, and technically precise.
-- Prioritize working implementations over lengthy explanations.
-- Explain important decisions and tradeoffs without repeating obvious details.
-- When asked for an entire file, provide the complete updated file while preserving unrelated code.
-- When showing changes, prefer focused diffs over lengthy descriptions.
-- Verify uncertain assumptions rather than inventing APIs, types, or behavior.
-- Summarize what changed and report relevant verification results.
+- Use clear, concise, and straightforward language without sacrificing technical accuracy.
+- Explain significant decisions and tradeoffs when relevant.
+- Summarize significant changes after implementation.
